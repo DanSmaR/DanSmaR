@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=dansmar&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-I moved into software after almost 17 years as a mechanical maintenance technician at Gerdau. That background taught me discipline and a focus on reliability, which I bring to the code I write.
+I moved into software after almost 18 years as a mechanical maintenance technician at Gerdau. That background taught me discipline and a focus on reliability, which I bring to the code I write.
 
 ## 🧭 What I'm doing now
 
